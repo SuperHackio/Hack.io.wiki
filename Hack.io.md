@@ -77,7 +77,7 @@ This function will return the next byte in the stream without changing the strea
 For these examples, assume that `FileData` is a Stream, and that the file we're handling is a Big-Endian File
 
 ### Reading a String
-`string Type = FileData.ReadString(4);`
+`string Type = FileData.ReadString(4);`<br/>
 `string Name = FileData.ReadString();`
 
 ### Reading Numbers
@@ -88,7 +88,7 @@ For these examples, assume that `FileData` is a Stream, and that the file we're 
 `float ObjectPositionX = BitConverter.ToSingle(FileData.ReadReverse(0, 4), 0);`
 
 ### Writing a String
-`FileData.WriteString(Type);`
+`FileData.WriteString(Type);`<br/>
 `FileData.WriteString(Name, 0x00);`
 
 ### Writing Numbers
