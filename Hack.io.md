@@ -5,9 +5,18 @@ This base class provides Read/Write functionality for the typical FileStream, Me
 ***
 
 # Table of Contents
-1. ()[]
-1. ()[]
-1. ()[]
+1. [Read(int Offset, int Count)](#readint-offset-int-count)
+2. [ReadReverse(int Offset, int Count)](readreverseint-offset-int-count)
+3. [WriteReverse(byte[] Array, int Offset, int Count)](#writereversebyte-array-int-offset-int-count)
+4. [ReadString()](#readstring)
+5. [ReadString(int StringLength)](#readstringint-stringlength)
+6. [ReadString(Encoding Encoding)](#readstringencoding-encoding)
+7. [ReadString(int StringLength, Encoding Encoding)](#readstringint-stringlength-encoding-encoding)
+8. [WriteString(string String)](#writestringstring-string)
+9. [WriteString(string String, byte Terminator)](#writestringstring-string-byte-terminator)
+10. [ReadChar(int CharLength, Encoding Encoding)](#readcharint-charlength-encoding-encoding)
+11. [PeekByte()](#peekbyte)
+
 
 ***
 
