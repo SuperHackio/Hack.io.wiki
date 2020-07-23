@@ -16,6 +16,7 @@ This base class provides Read/Write functionality for the typical FileStream, Me
 9. [WriteString(string String, byte Terminator)](#writestringstring-string-byte-terminator)
 10. [ReadChar(int CharLength, Encoding Encoding)](#readcharint-charlength-encoding-encoding)
 11. [PeekByte()](#peekbyte)
+12. **[Usage Samples](#usage-samples)**
 
 
 ***
