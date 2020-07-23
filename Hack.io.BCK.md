@@ -37,6 +37,6 @@ The BCK Class contains all the information about a given bone animation
 - `BCK()`: Create an Empty BCK
 - `BCK(string filename)`: Load a BCK from a file
 - `BCK(Stream BCKStream, string filename = null)`: Load a BCK from a stream (optionally with a given filename)
-- `Save(string Filename = null)`: Save the BCK to the given file. If you leave Filename as null, it will use the already existing filename. Will throw an error if the Filename was null, and you didn't provide one in the method call.
+- `void Save(string Filename = null)`: Save the BCK to the given file. If you leave Filename as null, it will use the already existing filename. Will throw an error if the Filename was null, and you didn't provide one in the method call.
 ***
 All 3 of the classes related to BCK are equatable to each other using both `.Equals()` and the `==` and `!=` operators. Each class also has a `ToString()` override, which is primarily used for Debugging Purposes.
