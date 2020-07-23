@@ -14,8 +14,8 @@ The BCK Class contains all the information about a given bone animation
   - `Default = 0x00`: The Default Loopmode of the game. Varies between games
   - `Once = 0x01`: The animation will play only once before stopping
   - `Loop = 0x02`: The animation will repeat forever
-  - `OnceAndReverse`: The animation will play forwards, and then play in reverse, stopping at the start.
-  - `OnceAndReverseLoop`: The animation will play forwards, and then play in reverse, then repeat instead of stopping
+  - `OnceAndReverse = 0x03`: The animation will play forwards, and then play in reverse, stopping at the start.
+  - `OnceAndReverseLoop = 0x04`: The animation will play forwards, and then play in reverse, then repeat instead of stopping
 - **BCK.Animation**
   - `List<BCK.Animation.Keyframe> ScaleXFrames`: The List of keyframes that hold data related to scaling a bone along it's X Axis
   - `List<BCK.Animation.Keyframe> ScaleYFrames`: The List of keyframes that hold data related to scaling a bone along it's Y Axis
@@ -39,4 +39,4 @@ The BCK Class contains all the information about a given bone animation
 - `BCK(Stream BCKStream, string filename = null)`: Load a BCK from a stream (optionally with a given filename)
 - `Save(string Filename = null)`: Save the BCK to the given file. If you leave Filename as null, it will use the already existing filename. Will throw an error if the Filename was null, and you didn't provide one in the method call.
 ***
-All 3 of the classes related to BCK are equatable to each other using both `.Equals()` and the `==` and `!=` operators. Each class also has a ToString override, which is primarily used for Debugging Purposes.
+All 3 of the classes related to BCK are equatable to each other using both `.Equals()` and the `==` and `!=` operators. Each class also has a `ToString()` override, which is primarily used for Debugging Purposes.
