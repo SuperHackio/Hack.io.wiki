@@ -29,6 +29,9 @@ The BCSV Class manages the main object that is your BCSV File
   - `void AddRange(BCSVEntry[] array)`: Adds all the provided BCSVEntry objects to the `Entries`
   - `void AddRange(List<BCSVField> list)`: Adds all the provided BCSVFields objects to the `Fields`
   - `void AddRange(BCSVField[] array)`: Adds all the provided BCSVFields objects to the `Fields`
+  - `void Insert(int index, BCSVEntry entry)`: Inserts the provided BCSVEntry to the `Entries` at position `index`
+  - `void InsertRange(int index, List<BCSVEntry> list)`: Adds all the provided BCSVEntry objects to the `Entries` at position `index`
+  - `void InsertRange(int index, BCSVEntry[] array)`: Adds all the provided BCSVEntry objects to the `Entries` at position `index`
   - `void Remove(int index)`: Removes the BCSVEntry at the provided index
   - `void Remove(BCSVEntry entry)`: Removes the provided BCSVEntry from the `Entries`
   - `void Remove(uint hashkey)`: Removes the BCSVField with the provided hash from `Fields`
