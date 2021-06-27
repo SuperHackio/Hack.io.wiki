@@ -47,6 +47,26 @@ The BCSV Class manages the main object that is your BCSV File
   - `uint FieldNameToHash(string field)`: Converts a string to a hash. Case-sensitive.
 
 ## BCSVEntry
-Todo
+The BCSVEntry class contains information about a given BCSV Entry
+- **Properties**
+  - `Dictionary<uint, object> Data`: This is a dictionary of entries where the "Key" is the FieldHash that the "Value" belongs in.
+- **Special**
+  - `BCSVEntry[uint hash]`: Get or Set the Data belonging to the FieldHash `hash`.
+  - `BCSVEntry == BCSVEntry`: Compare two BCSVEntries to see if the data inside them is equal
+    - Example: `if (EntryA == EntryB) {}`
+  - `BCSVEntry != BCSVEntry`: Compare two BCSVEntries to see if the data inside them is not equal
+    - Example: `if (EntryA != EntryB) {}`
+- **Constructors**
+  - `BCSVEntry()`: Create a new BCSV Entry that has no data whatsoever
+  - `BCSVEntry(Dictionary<uint, BCSVField> FieldSource)`: Create a new BCSV Entry that has blank data entries for the provided fields.
+    - Example: `BCSVEntry entry = new BCSVEntry(InputBCSV.Fields);`<br/>This will make a new entry with empty entries for all the fields in the Input BCSV
+- **Methods**
+  - `bool ContainsKey(uint hash)`: Checks if this BCSV Entry Contains data for a given hash
+  - `bool ContainsKey(BCSVField Field)`: Checks if this BCSV Entry Contains data for a given BCSVField
+  - `bool TryGetValue(uint hash, out object value)`: Tries to get a value inside this entry. Returns `false` if this entry has no data for the specified hash value
+  - `string ToClipboard()`: Creates a string representation of this entry which you can then use with `bool FromClipboard(string input). It can be sent to the system's [Clipboard](https://docs.microsoft.com/en-us/dotnet/api/system.windows.clipboard?view=net-5.0)
+  - `bool FromClipboard(string input)`: Sets the data values based on a string (which would ideally come from the system's [Clipboard](https://docs.microsoft.com/en-us/dotnet/api/system.windows.clipboard?view=net-5.0)). Returns `false` if the string is not a valid BCSV string.
+    - _Tip: To do "New From Clipboard" functionality, create a new BCSVEntry, then call `FromClipboard` on it._
+  - `bool Equals(object obj)`: Compares a BCSV to another object. Returns `false` if the `obj` is not also a BCSVEntry
 ## BCSVField
 Todo
