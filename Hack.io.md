@@ -92,8 +92,8 @@ For these examples, assume that `FileData` is a Stream, and that the file we're 
 `FileData.WriteString(Name, 0x00);`
 
 ### Writing Numbers
-`FileData.WriteReverse(BitConverter.GetBytes(ObjectCount), 0, 4);`<br/>
-`FileData.WriteReverse(BitConverter.GetBytes(ObjectOffset), 0, 4);`<br/>
-`FileData.WriteReverse(BitConverter.GetBytes(OObjectType), 0, 2);`<br/>
-`FileData.WriteReverse(BitConverter.GetBytes(ObjectID), 0, 2);`<br/>
-`FileData.WriteReverse(BitConverter.GetBytes(ObjectPositionX), 0, 4);`
+`FileData.WriteReverse(BitConverter.GetBytes((int)ObjectCount), 0, 4);`<br/>
+`FileData.WriteReverse(BitConverter.GetBytes((uint)ObjectOffset), 0, 4);`<br/>
+`FileData.WriteReverse(BitConverter.GetBytes((short)ObjectType), 0, 2);`<br/>
+`FileData.WriteReverse(BitConverter.GetBytes((ushort)ObjectID), 0, 2);`<br/>
+`FileData.WriteReverse(BitConverter.GetBytes((float)ObjectPositionX), 0, 4);`
